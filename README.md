@@ -42,15 +42,16 @@ pip install "git+https://github.com/leafeep-ai/addressee@v0.1.0"
 from addressee import Agent, Router
 
 router = Router(
-    [Agent("Ada", "Calendar and scheduling."), Agent("Bolt", "Deploys and CI.")],
-    judge,  # any function that calls any model, see below
+    [
+        Agent("Ada", "Calendar and scheduling."),
+        Agent("Bolt", "Deploys and CI."),
+    ],
+    judge,  # any function that calls any model
 )
 
-thread = [("Mina", "@Ada when is the design review?"), ("Ada", "Thursday at 3pm.")]
-
-router.route("can you move it to Friday?", sender="Mina", history=thread, last="Ada").agent  # 'Ada'
-router.route("Joon, want to grab lunch?", sender="Mina", history=thread, last="Ada").agent  # None
-router.route("@Bolt is staging up?", sender="Mina", mentions=["Bolt"]).agent  # 'Bolt', no model call
+router.route("can you move it to Friday?", last="Ada").agent  # 'Ada'
+router.route("Joon, want to grab lunch?", last="Ada").agent  # None
+router.route("@Bolt is staging up?", mentions=["Bolt"]).agent  # 'Bolt', by rule
 ```
 
 Not on PyPI by design. Install from a tag, or copy [`src/addressee/`](src/addressee) into
@@ -69,7 +70,7 @@ There is no model client inside. A judge is a function, sync or async:
 
 ```python
 def judge(ask):
-    return my_model(system=ask.system, prompt=ask.user, json_schema=ask.schema)
+    return my_model(ask.system, ask.user, schema=ask.schema)
 ```
 
 `ask.system` is identical for every message in a room, so it caches. Return whatever the
