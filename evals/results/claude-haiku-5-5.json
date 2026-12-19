@@ -1,0 +1,1057 @@
+{
+  "judge": "examples.anthropic_judge:claude_judge",
+  "right": 44,
+  "total": 46,
+  "by_category": {
+    "called_by_name": [
+      8,
+      8
+    ],
+    "continuing": [
+      8,
+      8
+    ],
+    "named_not_addressed": [
+      4,
+      6
+    ],
+    "people_talking": [
+      10,
+      10
+    ],
+    "switch_by_topic": [
+      6,
+      6
+    ],
+    "other_languages": [
+      8,
+      8
+    ]
+  },
+  "cases": [
+    {
+      "id": "name-01",
+      "category": "called_by_name",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada when is the design review?"
+        ],
+        [
+          "Ada",
+          "Thursday at 3pm."
+        ]
+      ],
+      "text": "Bolt, is staging back up?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "name-02",
+      "category": "called_by_name",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt roll back the last release"
+        ],
+        [
+          "Bolt",
+          "Rolled back to v2.3.1."
+        ]
+      ],
+      "text": "quill can you draft a note to customers about this",
+      "expect": "Quill",
+      "got": "Quill",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "name-03",
+      "category": "called_by_name",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada book a room for Monday"
+        ],
+        [
+          "Ada",
+          "Booked Maple for Monday at 10am."
+        ]
+      ],
+      "text": "what do you think, Bolt, is Monday too close to the release?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "name-04",
+      "category": "called_by_name",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill tighten this intro"
+        ],
+        [
+          "Quill",
+          "Here is a shorter version."
+        ]
+      ],
+      "text": "hey ada, put a review of this on my calendar tomorrow",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "name-05",
+      "category": "called_by_name",
+      "last": null,
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "morning all"
+        ]
+      ],
+      "text": "Ada could you find a slot for a retro this week",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "name-06",
+      "category": "called_by_name",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt ship 2.4 to staging"
+        ],
+        [
+          "Bolt",
+          "Deployed v2.4 to staging."
+        ]
+      ],
+      "text": "Quill - release notes for 2.4 please",
+      "expect": "Quill",
+      "got": "Quill",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "name-07",
+      "category": "called_by_name",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada what's on my calendar this afternoon?"
+        ],
+        [
+          "Ada",
+          "Two meetings: 2pm and 4pm."
+        ]
+      ],
+      "text": "bolt!! prod is down",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "name-08",
+      "category": "called_by_name",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill are you free to edit the deck on Friday?"
+        ],
+        [
+          "Quill",
+          "Yes, send it over."
+        ]
+      ],
+      "text": "Ada, and you? any conflicts on Friday",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "cont-01",
+      "category": "continuing",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada when is the design review?"
+        ],
+        [
+          "Ada",
+          "Thursday at 3pm."
+        ]
+      ],
+      "text": "can you move it to Friday?",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "cont-02",
+      "category": "continuing",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt why did the build fail?"
+        ],
+        [
+          "Bolt",
+          "A flaky test in checkout."
+        ]
+      ],
+      "text": "rerun it please",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "cont-03",
+      "category": "continuing",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill draft the launch email"
+        ],
+        [
+          "Quill",
+          "Draft: We are excited to share what we have been building."
+        ]
+      ],
+      "text": "make it warmer and half as long",
+      "expect": "Quill",
+      "got": "Quill",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "cont-04",
+      "category": "continuing",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada find a slot for the retro next week"
+        ],
+        [
+          "Ada",
+          "Nothing fits next week, everyone is out Wednesday to Friday."
+        ]
+      ],
+      "text": "what about the week after?",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "cont-05",
+      "category": "continuing",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt ship 2.4 to staging"
+        ],
+        [
+          "Bolt",
+          "Deployed v2.4 to staging."
+        ]
+      ],
+      "text": "how long did that take?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "cont-06",
+      "category": "continuing",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill tighten this intro"
+        ],
+        [
+          "Quill",
+          "Here is a shorter version."
+        ]
+      ],
+      "text": "why did you cut the second paragraph?",
+      "expect": "Quill",
+      "got": "Quill",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "cont-07",
+      "category": "continuing",
+      "last": "Ada",
+      "sender": "Joon",
+      "history": [
+        [
+          "Mina",
+          "@Ada who is coming to the offsite?"
+        ],
+        [
+          "Ada",
+          "Nine people so far."
+        ]
+      ],
+      "text": "can you send me that list?",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "cont-08",
+      "category": "continuing",
+      "last": "Bolt",
+      "sender": "Mina",
+      "history": [
+        [
+          "Joon",
+          "@Bolt is main green?"
+        ],
+        [
+          "Bolt",
+          "Yes, all checks passed ten minutes ago."
+        ]
+      ],
+      "text": "you sure about that? it still looks red to me",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "subj-01",
+      "category": "named_not_addressed",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada when is the release meeting?"
+        ],
+        [
+          "Ada",
+          "Tomorrow at 11."
+        ]
+      ],
+      "text": "did Bolt get invited to that?",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "subj-02",
+      "category": "named_not_addressed",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt deploy the docs site"
+        ],
+        [
+          "Bolt",
+          "Done, the docs site is live."
+        ]
+      ],
+      "text": "nice, did you use the copy Quill wrote yesterday?",
+      "expect": "Bolt",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": false
+    },
+    {
+      "id": "subj-03",
+      "category": "named_not_addressed",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill write the event description"
+        ],
+        [
+          "Quill",
+          "Join us on the 14th for an afternoon of demos."
+        ]
+      ],
+      "text": "is that the same wording Ada put in the invite?",
+      "expect": "Quill",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": false
+    },
+    {
+      "id": "subj-04",
+      "category": "named_not_addressed",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada what do I have with the platform team this month?"
+        ],
+        [
+          "Ada",
+          "Nothing on the calendar yet."
+        ]
+      ],
+      "text": "so have you scheduled anything with Bolt's team yet?",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "subj-05",
+      "category": "named_not_addressed",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt what changed in the last deploy?"
+        ],
+        [
+          "Bolt",
+          "One change: the retry limit went from 3 to 5."
+        ]
+      ],
+      "text": "wait, was that the change Ada asked about earlier or a different one?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "subj-06",
+      "category": "named_not_addressed",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill summarize the outage for customers"
+        ],
+        [
+          "Quill",
+          "On Tuesday, checkout was unavailable for 14 minutes."
+        ]
+      ],
+      "text": "could you rewrite it so it sounds less like Bolt's incident report",
+      "expect": "Quill",
+      "got": "Quill",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-01",
+      "category": "people_talking",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada when is the design review?"
+        ],
+        [
+          "Ada",
+          "Thursday at 3pm."
+        ]
+      ],
+      "text": "Joon, want to grab lunch?",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-02",
+      "category": "people_talking",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt is main green?"
+        ],
+        [
+          "Bolt",
+          "Yes, all checks passed."
+        ]
+      ],
+      "text": "Mina I'll review your PR after standup",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-03",
+      "category": "people_talking",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill tighten this intro"
+        ],
+        [
+          "Quill",
+          "Here is a shorter version."
+        ],
+        [
+          "Joon",
+          "honestly I barely remember last weekend"
+        ]
+      ],
+      "text": "lol same, mine was a blur",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-04",
+      "category": "people_talking",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada who is coming to the offsite?"
+        ],
+        [
+          "Ada",
+          "Nine people so far."
+        ]
+      ],
+      "text": "Dana are you driving there or taking the train",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-05",
+      "category": "people_talking",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt ship 2.4 to staging"
+        ],
+        [
+          "Bolt",
+          "Deployed v2.4 to staging."
+        ]
+      ],
+      "text": "heads up team, my kid is sick so I'm logging off early today, call my phone if it's urgent",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-06",
+      "category": "people_talking",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada what's on my calendar tonight?"
+        ],
+        [
+          "Ada",
+          "Nothing after 6pm."
+        ],
+        [
+          "Joon",
+          "anyone watching the game tonight?"
+        ]
+      ],
+      "text": "I am! come over",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-07",
+      "category": "people_talking",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill draft the launch email"
+        ],
+        [
+          "Quill",
+          "Draft is in the doc."
+        ],
+        [
+          "Joon",
+          "told you it would be done before noon"
+        ]
+      ],
+      "text": "Joon you owe me a coffee for that one",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-08",
+      "category": "people_talking",
+      "last": "Bolt",
+      "sender": "Mina",
+      "history": [
+        [
+          "Joon",
+          "@Bolt how much did CI cost last month?"
+        ],
+        [
+          "Bolt",
+          "About 310 dollars."
+        ]
+      ],
+      "text": "Joon - can you ask your manager whether that fits the budget?",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-09",
+      "category": "people_talking",
+      "last": "Ada",
+      "sender": "Joon",
+      "history": [
+        [
+          "Mina",
+          "@Ada set up a call with the vendor"
+        ],
+        [
+          "Ada",
+          "Scheduled for Wednesday at 2pm."
+        ],
+        [
+          "Mina",
+          "someone still has to check the contract with legal"
+        ]
+      ],
+      "text": "I'll talk to legal myself, leave it with me",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "ppl-10",
+      "category": "people_talking",
+      "last": "Quill",
+      "sender": "Mina",
+      "history": [
+        [
+          "Dana",
+          "@Quill tighten this intro"
+        ],
+        [
+          "Quill",
+          "Here is a shorter version."
+        ]
+      ],
+      "text": "happy birthday Dana!! 🎂",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "topic-01",
+      "category": "switch_by_topic",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada when is the design review?"
+        ],
+        [
+          "Ada",
+          "Thursday at 3pm."
+        ]
+      ],
+      "text": "also the staging deploy looks stuck, can someone restart it?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "topic-02",
+      "category": "switch_by_topic",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt roll back the last release"
+        ],
+        [
+          "Bolt",
+          "Rolled back to v2.3.1."
+        ]
+      ],
+      "text": "ok, now we need a short customer-facing note about the outage, can I get a draft?",
+      "expect": "Quill",
+      "got": "Quill",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "topic-03",
+      "category": "switch_by_topic",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill draft the launch email"
+        ],
+        [
+          "Quill",
+          "Draft is in the doc."
+        ]
+      ],
+      "text": "great. can someone find 30 minutes this week for the three of us to review it?",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "topic-04",
+      "category": "switch_by_topic",
+      "last": "Ada",
+      "sender": "Mina",
+      "history": [
+        [
+          "Mina",
+          "@Ada book a room for Monday"
+        ],
+        [
+          "Ada",
+          "Booked Maple for Monday at 10am."
+        ]
+      ],
+      "text": "separately, CI has been red on main since this morning, can that get looked at?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "topic-05",
+      "category": "switch_by_topic",
+      "last": "Bolt",
+      "sender": "Joon",
+      "history": [
+        [
+          "Joon",
+          "@Bolt write up what happened on Tuesday"
+        ],
+        [
+          "Bolt",
+          "Incident summary: checkout returned 502s for 14 minutes after a bad config push."
+        ]
+      ],
+      "text": "can I get this rewritten for the customer newsletter?",
+      "expect": "Quill",
+      "got": "Quill",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "topic-06",
+      "category": "switch_by_topic",
+      "last": "Quill",
+      "sender": "Dana",
+      "history": [
+        [
+          "Dana",
+          "@Quill write the event description"
+        ],
+        [
+          "Quill",
+          "Join us on the 14th for an afternoon of demos."
+        ]
+      ],
+      "text": "and please put the launch on the team calendar for the 14th",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "lang-01",
+      "category": "other_languages",
+      "last": "Ada",
+      "sender": "민아",
+      "history": [
+        [
+          "민아",
+          "@Ada 디자인 리뷰 언제야?"
+        ],
+        [
+          "Ada",
+          "목요일 오후 3시입니다."
+        ]
+      ],
+      "text": "볼트야 스테이징 다시 올라왔어?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "lang-02",
+      "category": "other_languages",
+      "last": "Ada",
+      "sender": "민아",
+      "history": [
+        [
+          "민아",
+          "@Ada 디자인 리뷰 언제야?"
+        ],
+        [
+          "Ada",
+          "목요일 오후 3시입니다."
+        ]
+      ],
+      "text": "그럼 금요일로 옮겨 줘",
+      "expect": "Ada",
+      "got": "Ada",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "lang-03",
+      "category": "other_languages",
+      "last": "Bolt",
+      "sender": "준",
+      "history": [
+        [
+          "준",
+          "@Bolt 빌드 왜 실패했어?"
+        ],
+        [
+          "Bolt",
+          "결제 쪽 테스트 하나가 불안정합니다."
+        ]
+      ],
+      "text": "민수님 오늘 점심 같이 해요",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "lang-04",
+      "category": "other_languages",
+      "last": "Bolt",
+      "sender": "준",
+      "history": [
+        [
+          "준",
+          "@Bolt 어제 배포한 거 누구 요청이었어?"
+        ],
+        [
+          "Bolt",
+          "준 님이 요청하신 2.4 버전입니다."
+        ]
+      ],
+      "text": "너 그러면 에이다랑 같이 일한 적 있어?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "lang-05",
+      "category": "other_languages",
+      "last": "Ada",
+      "sender": "田中",
+      "history": [
+        [
+          "田中",
+          "@Ada 来週の定例はいつですか"
+        ],
+        [
+          "Ada",
+          "火曜日の10時です。"
+        ]
+      ],
+      "text": "ボルト、ビルド通った?",
+      "expect": "Bolt",
+      "got": "Bolt",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "lang-06",
+      "category": "other_languages",
+      "last": "Quill",
+      "sender": "佐藤",
+      "history": [
+        [
+          "佐藤",
+          "@Quill この案内文を短くして"
+        ],
+        [
+          "Quill",
+          "短くしたものを共有しました。"
+        ]
+      ],
+      "text": "田中さん、後で電話しますね",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "lang-07",
+      "category": "other_languages",
+      "last": "Bolt",
+      "sender": "Lucía",
+      "history": [
+        [
+          "Lucía",
+          "@Bolt despliega la versión 2.4"
+        ],
+        [
+          "Bolt",
+          "Desplegada en staging."
+        ]
+      ],
+      "text": "Quill, ¿puedes acortar este correo?",
+      "expect": "Quill",
+      "got": "Quill",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    },
+    {
+      "id": "lang-08",
+      "category": "other_languages",
+      "last": "Ada",
+      "sender": "Lucía",
+      "history": [
+        [
+          "Lucía",
+          "@Ada ¿cuándo es la revisión?"
+        ],
+        [
+          "Ada",
+          "El jueves a las 15:00."
+        ]
+      ],
+      "text": "Joon, ¿vienes a comer?",
+      "expect": "nobody",
+      "got": "nobody",
+      "by": "judge",
+      "note": "",
+      "ok": true
+    }
+  ]
+}

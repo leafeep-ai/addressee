@@ -1,0 +1,40 @@
+name: Wrong decision
+description: A message was routed to the wrong agent, or to an agent when it should have been nobody.
+labels: [eval-case]
+body:
+  - type: textarea
+    id: thread
+    attributes:
+      label: The thread
+      description: The last few lines before the message, with names changed if needed.
+      placeholder: |
+        Mina: @Ada when is the design review?
+        Ada: Thursday at 3pm.
+    validations:
+      required: true
+  - type: input
+    id: message
+    attributes:
+      label: The message
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: Who should have reacted
+      placeholder: Ada, or nobody
+    validations:
+      required: true
+  - type: input
+    id: got
+    attributes:
+      label: Who reacted, and what decided it
+      description: The decision's `agent` and `by`.
+      placeholder: Bolt, by judge
+    validations:
+      required: true
+  - type: input
+    id: judge
+    attributes:
+      label: Judge
+      description: Which model your judge calls, if it was the judge that decided.

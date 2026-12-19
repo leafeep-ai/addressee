@@ -1,0 +1,25 @@
+name: Bug
+description: Something raises, or behaves differently from the documentation.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: A short script that reproduces it is the fastest way to a fix.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: addressee 0.1.0, Python 3.12
+    validations:
+      required: true

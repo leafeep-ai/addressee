@@ -1,0 +1,74 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "addressee"
+dynamic = ["version"]
+description = "Decide which AI agent, if any, should answer a message nobody tagged."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Leafeep", email = "contact@leafeep.com" }]
+keywords = [
+    "addressee-detection",
+    "multi-agent",
+    "agents",
+    "chatbot",
+    "slack",
+    "discord",
+    "llm",
+    "routing",
+    "turn-taking",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Communications :: Chat",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8", "mypy>=1.13"]
+
+[project.urls]
+Homepage = "https://github.com/leafeep-ai/addressee"
+Repository = "https://github.com/leafeep-ai/addressee"
+Issues = "https://github.com/leafeep-ai/addressee/issues"
+Changelog = "https://github.com/leafeep-ai/addressee/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/addressee/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/addressee"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "BLE"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = ["src/addressee"]
