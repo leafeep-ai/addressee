@@ -15,6 +15,7 @@ decisions.
 ## Invariants
 
 - The package has zero dependencies and imports no model SDK. Do not add either.
+- It is distributed from GitHub tags, not PyPI. Do not add a publishing workflow.
 - `route()` never raises because a judge failed. Failures become a fallback decision.
 - `Ask.system` must not depend on the message, or prompt caching breaks.
 - Public types are frozen dataclasses. There are no base classes to inherit from.

@@ -35,14 +35,15 @@ jobs:
           python examples/any_model.py
           python examples/custom_rules.py
 
-  build:
-    name: Build
+  install:
+    name: Install from a clean checkout
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - run: pip install build twine
-      - run: python -m build
-      - run: twine check dist/*
+      - run: pip install .
+      - name: Import outside the source tree
+        working-directory: ${{ runner.temp }}
+        run: python -c "import addressee; print(addressee.__version__)"

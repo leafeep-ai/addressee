@@ -48,9 +48,20 @@ one of the agents, or nobody?**
 
 ## Install
 
+addressee is distributed from GitHub, not from PyPI. Install a tagged release:
+
 ```sh
-pip install git+https://github.com/leafeep-ai/addressee
+pip install "git+https://github.com/leafeep-ai/addressee@v0.1.0"
 ```
+
+Or pin it in `requirements.txt` or `pyproject.toml`:
+
+```
+addressee @ git+https://github.com/leafeep-ai/addressee@v0.1.0
+```
+
+It has no dependencies, so vendoring works too: copy [`src/addressee/`](src/addressee) into
+your project and keep the [license](LICENSE) with it.
 
 ## Quick start
 

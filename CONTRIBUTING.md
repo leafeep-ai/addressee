@@ -49,5 +49,6 @@ of `python evals/run.py <your judge>` before and after, and say which model you 
 
 ## Releases
 
-Maintainers bump `__version__` in `src/addressee/__init__.py`, add a section to
-`CHANGELOG.md`, tag `vX.Y.Z` and publish a GitHub release.
+addressee is distributed from GitHub and is not published to PyPI. Maintainers bump
+`__version__` in `src/addressee/__init__.py`, add a section to `CHANGELOG.md`, update the
+tag in the README's install commands, tag `vX.Y.Z` and publish a GitHub release.
