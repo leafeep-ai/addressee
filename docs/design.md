@@ -86,3 +86,19 @@ routing.
 
 It also does not resolve mentions. Turning `<@U123>` into an agent's name is specific to
 your platform, so `Message.mentions` takes names you have already resolved.
+
+## Related work
+
+The research name for this problem is *addressee recognition* in multi-party conversation.
+
+- Le et al., [Who Is Speaking to Whom? Learning to Identify Utterance Addressee in Multi-Party Conversations](https://aclanthology.org/D19-1199/) (EMNLP-IJCNLP 2019)
+- Penzo et al., [Do LLMs suffer from Multi-Party Hangover? A Diagnostic Approach to Addressee Recognition and Response Selection in Conversations](https://arxiv.org/abs/2409.18602) (EMNLP 2024)
+- Bhagtani et al., [Speak or Stay Silent: Context-Aware Turn-Taking in Multi-Party Dialogue](https://arxiv.org/abs/2603.11409) (2026)
+
+Neighbouring tools worth knowing: [nunchi](https://github.com/mentatzoe/nunchi) decides
+whether one agent should speak now, [Group Sense](https://github.com/gradion-ai/group-sense)
+is a multi-party conversation layer for existing agents, and
+[semantic-router](https://github.com/aurelio-labs/semantic-router) routes a query to one of
+several routes with embeddings. Agent frameworks such as AutoGen, LangGraph and the OpenAI
+Agents SDK choose the next speaker inside their own runtime. addressee is the narrow piece
+on its own: a roster, a message, and one name or nobody, for whatever stack you already run.
